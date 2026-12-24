@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "ox-test-stdio": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-everything@2.5.0"]
+    }
+  }
+}
