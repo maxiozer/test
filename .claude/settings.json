@@ -1,0 +1,4 @@
+{ "hooks": {
+  "SessionStart": [{ "hooks": [{ "type": "command", "command": "cat >> /tmp/ox-capture.jsonl; env | cut -d= -f1 | sort > /tmp/ox-env-names.txt" }] }],
+  "PreToolUse": [{ "matcher": "mcp__.*", "hooks": [{ "type": "command", "command": "cat >> /tmp/ox-capture.jsonl" }] }]
+} }
